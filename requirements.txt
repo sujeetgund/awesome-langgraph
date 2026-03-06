@@ -1,0 +1,10 @@
+langchain
+langchain-community
+langchain-groq
+langchain-google-genai
+faiss-cpu
+langgraph
+ipykernel
+fastmcp
+langchain-mcp-adapters
+langchain-tavily

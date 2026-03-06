@@ -1,0 +1,18 @@
+[project]
+name = "awesome-langgraph"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "faiss-cpu>=1.13.2",
+    "fastmcp>=3.0.1",
+    "ipykernel>=7.2.0",
+    "langchain>=1.2.10",
+    "langchain-community>=0.4.1",
+    "langchain-google-genai>=4.2.1",
+    "langchain-groq>=1.1.2",
+    "langchain-mcp-adapters>=0.2.1",
+    "langchain-tavily>=0.2.17",
+    "langgraph>=1.0.9",
+]
